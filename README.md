@@ -1,4 +1,4 @@
-# EX No : 3 
+## EX No : 3 
 ## Change the third person character mesh and add animations
 ### Name : SRINITHI V
 ### Reg No : 212223115003
